@@ -1,0 +1,42 @@
+{
+  "file": "28_V001_INV-4008_scan.pdf",
+  "document_type": "invoice",
+  "vendor_name": "Northwind Industrial Supply",
+  "vendor_tax_id": "US-47-1938274",
+  "invoice_number": "INV-4008",
+  "invoice_date": "2026-11-11",
+  "due_date": "2026-12-11",
+  "po_number": "PO-2026-1023",
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "NW-GL-L",
+      "description": "Nitrile work gloves, size L (pair)",
+      "quantity": 15.0,
+      "unit_price": 2.15,
+      "amount": 32.25
+    },
+    {
+      "sku": "NW-LUB-5",
+      "description": "Machine lubricant 5L",
+      "quantity": 24.0,
+      "unit_price": 46.9,
+      "amount": 1125.6
+    },
+    {
+      "sku": "NW-HB-12",
+      "description": "Hex bolt M12 x 60, zinc (box of 100)",
+      "quantity": 20.0,
+      "unit_price": 38.5,
+      "amount": 770.0
+    }
+  ],
+  "subtotal": 1927.85,
+  "tax_amount": 159.05,
+  "shipping_amount": 0.0,
+  "total": 2086.9,
+  "is_scan": true,
+  "expected_issues": [
+    "qty_over_po"
+  ]
+}

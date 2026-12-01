@@ -1,0 +1,33 @@
+{
+  "file": "06_V006_INV-1827.pdf",
+  "document_type": "invoice",
+  "vendor_name": "Summit Safety Gear",
+  "vendor_tax_id": "US-91-4402816",
+  "invoice_number": "INV-1827",
+  "invoice_date": "2026-10-16",
+  "due_date": "2026-11-15",
+  "po_number": "PO-2026-1006",
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "SS-HH-W",
+      "description": "Hard hat, white, ratchet",
+      "quantity": 2.0,
+      "unit_price": 18.9,
+      "amount": 37.8
+    },
+    {
+      "sku": "SS-VEST-L",
+      "description": "Hi-vis vest class 2, L",
+      "quantity": 50.0,
+      "unit_price": 9.8,
+      "amount": 490.0
+    }
+  ],
+  "subtotal": 527.8,
+  "tax_amount": 0.0,
+  "shipping_amount": 0,
+  "total": 527.8,
+  "is_scan": false,
+  "expected_issues": []
+}

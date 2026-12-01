@@ -1,0 +1,33 @@
+{
+  "file": "08_V009_INV-2007.pdf",
+  "document_type": "invoice",
+  "vendor_name": "Granite Tools & Hardware",
+  "vendor_tax_id": "US-38-6620915",
+  "invoice_number": "INV-2007",
+  "invoice_date": "2026-10-22",
+  "due_date": "2026-11-21",
+  "po_number": "PO-2026-1008",
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "GT-BIT-SET",
+      "description": "Drill bit set, cobalt, 29 pc",
+      "quantity": 6.0,
+      "unit_price": 62.3,
+      "amount": 373.8
+    },
+    {
+      "sku": "GT-WR-SET",
+      "description": "Combination wrench set SAE/metric",
+      "quantity": 4.0,
+      "unit_price": 88.4,
+      "amount": 353.6
+    }
+  ],
+  "subtotal": 727.4,
+  "tax_amount": 45.46,
+  "shipping_amount": 25.0,
+  "total": 797.86,
+  "is_scan": false,
+  "expected_issues": []
+}

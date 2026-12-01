@@ -1,0 +1,29 @@
+{
+  "file": "19_X999_INV-5991.pdf",
+  "document_type": "invoice",
+  "vendor_name": "Quickstar Trading",
+  "vendor_tax_id": null,
+  "invoice_number": "INV-5991",
+  "invoice_date": "2026-10-17",
+  "due_date": "2026-11-16",
+  "po_number": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "QS-MISC",
+      "description": "General merchandise",
+      "quantity": 3,
+      "unit_price": 450.0,
+      "amount": 1350.0
+    }
+  ],
+  "subtotal": 1350.0,
+  "tax_amount": 0.0,
+  "shipping_amount": 0.0,
+  "total": 1350.0,
+  "is_scan": false,
+  "expected_issues": [
+    "unknown_vendor",
+    "missing_po"
+  ]
+}

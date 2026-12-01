@@ -1,0 +1,33 @@
+{
+  "file": "26_V004_INV-6573_scan.pdf",
+  "document_type": "invoice",
+  "vendor_name": "Atlas Fasteners Ltd",
+  "vendor_tax_id": "GB 284 1937 22",
+  "invoice_number": "INV-6573",
+  "invoice_date": "2026-11-09",
+  "due_date": "2026-12-09",
+  "po_number": "PO-2026-1021",
+  "currency": "GBP",
+  "line_items": [
+    {
+      "sku": "AF-SS-M8",
+      "description": "Stainless socket screw M8x25 (100)",
+      "quantity": 10.0,
+      "unit_price": 27.4,
+      "amount": 274.0
+    },
+    {
+      "sku": "AF-RIV-48",
+      "description": "Blind rivet 4.8x12 (500)",
+      "quantity": 20.0,
+      "unit_price": 31.2,
+      "amount": 624.0
+    }
+  ],
+  "subtotal": 898.0,
+  "tax_amount": 179.6,
+  "shipping_amount": 0,
+  "total": 1077.6,
+  "is_scan": true,
+  "expected_issues": []
+}

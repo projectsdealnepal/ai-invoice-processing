@@ -1,0 +1,33 @@
+{
+  "file": "03_V003_INV-4440.pdf",
+  "document_type": "invoice",
+  "vendor_name": "Cedar & Pine Office Goods",
+  "vendor_tax_id": "US-26-5510938",
+  "invoice_number": "INV-4440",
+  "invoice_date": "2026-10-07",
+  "due_date": "2026-11-06",
+  "po_number": "PO-2026-1003",
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "CP-PEN-BL",
+      "description": "Ballpoint pens blue (box of 50)",
+      "quantity": 50.0,
+      "unit_price": 11.4,
+      "amount": 570.0
+    },
+    {
+      "sku": "CP-TON-26",
+      "description": "Toner cartridge 26A compatible",
+      "quantity": 2.0,
+      "unit_price": 64.99,
+      "amount": 129.98
+    }
+  ],
+  "subtotal": 699.98,
+  "tax_amount": 42.0,
+  "shipping_amount": 48.5,
+  "total": 790.48,
+  "is_scan": false,
+  "expected_issues": []
+}

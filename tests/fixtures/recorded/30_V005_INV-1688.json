@@ -1,0 +1,39 @@
+{
+  "document_type": "invoice",
+  "vendor_name": "Helix Electronics GmbH",
+  "vendor_tax_id": "DE 318 274 991",
+  "invoice_number": "INV-1688",
+  "invoice_date": "2026-11-10",
+  "due_date": "2026-12-10",
+  "po_number": "PO-2026-1025",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "sku": "HX-REL-4",
+      "description": "Relay module 4-channel",
+      "quantity": 24.0,
+      "unit_price": 23.5,
+      "amount": 564.0
+    },
+    {
+      "sku": "HX-CBL-5M",
+      "description": "Shielded sensor cable 5m",
+      "quantity": 12.0,
+      "unit_price": 12.8,
+      "amount": 153.6
+    },
+    {
+      "sku": "HX-PLC-IO",
+      "description": "PLC I/O expansion module",
+      "quantity": 12.0,
+      "unit_price": 214.0,
+      "amount": 2568.0
+    }
+  ],
+  "subtotal": 3285.6,
+  "tax_amount": 624.26,
+  "total": 3909.86,
+  "shipping_amount": null,
+  "uncertain_fields": [],
+  "notes": null
+}

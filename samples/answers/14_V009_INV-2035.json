@@ -1,0 +1,42 @@
+{
+  "file": "14_V009_INV-2035.pdf",
+  "document_type": "invoice",
+  "vendor_name": "Granite Tools & Hardware",
+  "vendor_tax_id": "US-38-6620915",
+  "invoice_number": "INV-2035",
+  "invoice_date": "2026-10-10",
+  "due_date": "2026-11-09",
+  "po_number": "PO-2026-1014",
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "GT-TAPE-25",
+      "description": "Tape measure 25ft",
+      "quantity": 5.0,
+      "unit_price": 12.95,
+      "amount": 64.75
+    },
+    {
+      "sku": "GT-DRL-20",
+      "description": "Cordless drill 20V kit",
+      "quantity": 2.0,
+      "unit_price": 149.0,
+      "amount": 298.0
+    },
+    {
+      "sku": "GT-WR-SET",
+      "description": "Combination wrench set SAE/metric",
+      "quantity": 3.0,
+      "unit_price": 88.4,
+      "amount": 265.2
+    }
+  ],
+  "subtotal": 627.95,
+  "tax_amount": 39.25,
+  "shipping_amount": 0.0,
+  "total": 667.2,
+  "is_scan": false,
+  "expected_issues": [
+    "partial_delivery"
+  ]
+}

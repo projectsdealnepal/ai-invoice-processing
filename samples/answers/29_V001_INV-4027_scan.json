@@ -1,0 +1,285 @@
+{
+  "file": "29_V001_INV-4027_scan.pdf",
+  "document_type": "invoice",
+  "vendor_name": "Northwind Industrial Supply",
+  "vendor_tax_id": "US-47-1938274",
+  "invoice_number": "INV-4027",
+  "invoice_date": "2026-11-21",
+  "due_date": "2026-12-21",
+  "po_number": "PO-2026-1024",
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "NW-001",
+      "description": "Assorted fastener kit #1",
+      "quantity": 20.0,
+      "unit_price": 35.28,
+      "amount": 705.6
+    },
+    {
+      "sku": "NW-002",
+      "description": "Assorted fastener kit #2",
+      "quantity": 5.0,
+      "unit_price": 42.36,
+      "amount": 211.8
+    },
+    {
+      "sku": "NW-003",
+      "description": "Assorted fastener kit #3",
+      "quantity": 20.0,
+      "unit_price": 57.16,
+      "amount": 1143.2
+    },
+    {
+      "sku": "NW-004",
+      "description": "Assorted fastener kit #4",
+      "quantity": 20.0,
+      "unit_price": 41.54,
+      "amount": 830.8
+    },
+    {
+      "sku": "NW-005",
+      "description": "Assorted fastener kit #5",
+      "quantity": 5.0,
+      "unit_price": 29.03,
+      "amount": 145.15
+    },
+    {
+      "sku": "NW-006",
+      "description": "Assorted fastener kit #6",
+      "quantity": 20.0,
+      "unit_price": 48.48,
+      "amount": 969.6
+    },
+    {
+      "sku": "NW-007",
+      "description": "Assorted fastener kit #7",
+      "quantity": 10.0,
+      "unit_price": 25.69,
+      "amount": 256.9
+    },
+    {
+      "sku": "NW-008",
+      "description": "Assorted fastener kit #8",
+      "quantity": 10.0,
+      "unit_price": 8.9,
+      "amount": 89.0
+    },
+    {
+      "sku": "NW-009",
+      "description": "Assorted fastener kit #9",
+      "quantity": 20.0,
+      "unit_price": 25.83,
+      "amount": 516.6
+    },
+    {
+      "sku": "NW-010",
+      "description": "Assorted fastener kit #10",
+      "quantity": 5.0,
+      "unit_price": 6.84,
+      "amount": 34.2
+    },
+    {
+      "sku": "NW-011",
+      "description": "Assorted fastener kit #11",
+      "quantity": 5.0,
+      "unit_price": 28.12,
+      "amount": 140.6
+    },
+    {
+      "sku": "NW-012",
+      "description": "Assorted fastener kit #12",
+      "quantity": 5.0,
+      "unit_price": 22.38,
+      "amount": 111.9
+    },
+    {
+      "sku": "NW-013",
+      "description": "Assorted fastener kit #13",
+      "quantity": 5.0,
+      "unit_price": 8.84,
+      "amount": 44.2
+    },
+    {
+      "sku": "NW-014",
+      "description": "Assorted fastener kit #14",
+      "quantity": 20.0,
+      "unit_price": 11.62,
+      "amount": 232.4
+    },
+    {
+      "sku": "NW-015",
+      "description": "Assorted fastener kit #15",
+      "quantity": 5.0,
+      "unit_price": 57.09,
+      "amount": 285.45
+    },
+    {
+      "sku": "NW-016",
+      "description": "Assorted fastener kit #16",
+      "quantity": 20.0,
+      "unit_price": 4.45,
+      "amount": 89.0
+    },
+    {
+      "sku": "NW-017",
+      "description": "Assorted fastener kit #17",
+      "quantity": 5.0,
+      "unit_price": 38.0,
+      "amount": 190.0
+    },
+    {
+      "sku": "NW-018",
+      "description": "Assorted fastener kit #18",
+      "quantity": 5.0,
+      "unit_price": 39.16,
+      "amount": 195.8
+    },
+    {
+      "sku": "NW-019",
+      "description": "Assorted fastener kit #19",
+      "quantity": 10.0,
+      "unit_price": 37.33,
+      "amount": 373.3
+    },
+    {
+      "sku": "NW-020",
+      "description": "Assorted fastener kit #20",
+      "quantity": 10.0,
+      "unit_price": 10.0,
+      "amount": 100.0
+    },
+    {
+      "sku": "NW-021",
+      "description": "Assorted fastener kit #21",
+      "quantity": 10.0,
+      "unit_price": 59.61,
+      "amount": 596.1
+    },
+    {
+      "sku": "NW-022",
+      "description": "Assorted fastener kit #22",
+      "quantity": 10.0,
+      "unit_price": 30.38,
+      "amount": 303.8
+    },
+    {
+      "sku": "NW-023",
+      "description": "Assorted fastener kit #23",
+      "quantity": 10.0,
+      "unit_price": 7.9,
+      "amount": 79.0
+    },
+    {
+      "sku": "NW-024",
+      "description": "Assorted fastener kit #24",
+      "quantity": 5.0,
+      "unit_price": 45.73,
+      "amount": 228.65
+    },
+    {
+      "sku": "NW-025",
+      "description": "Assorted fastener kit #25",
+      "quantity": 20.0,
+      "unit_price": 18.09,
+      "amount": 361.8
+    },
+    {
+      "sku": "NW-026",
+      "description": "Assorted fastener kit #26",
+      "quantity": 20.0,
+      "unit_price": 12.2,
+      "amount": 244.0
+    },
+    {
+      "sku": "NW-027",
+      "description": "Assorted fastener kit #27",
+      "quantity": 5.0,
+      "unit_price": 14.7,
+      "amount": 73.5
+    },
+    {
+      "sku": "NW-028",
+      "description": "Assorted fastener kit #28",
+      "quantity": 20.0,
+      "unit_price": 23.62,
+      "amount": 472.4
+    },
+    {
+      "sku": "NW-029",
+      "description": "Assorted fastener kit #29",
+      "quantity": 20.0,
+      "unit_price": 33.96,
+      "amount": 679.2
+    },
+    {
+      "sku": "NW-030",
+      "description": "Assorted fastener kit #30",
+      "quantity": 5.0,
+      "unit_price": 46.21,
+      "amount": 231.05
+    },
+    {
+      "sku": "NW-031",
+      "description": "Assorted fastener kit #31",
+      "quantity": 10.0,
+      "unit_price": 58.77,
+      "amount": 587.7
+    },
+    {
+      "sku": "NW-032",
+      "description": "Assorted fastener kit #32",
+      "quantity": 5.0,
+      "unit_price": 42.68,
+      "amount": 213.4
+    },
+    {
+      "sku": "NW-033",
+      "description": "Assorted fastener kit #33",
+      "quantity": 10.0,
+      "unit_price": 32.55,
+      "amount": 325.5
+    },
+    {
+      "sku": "NW-034",
+      "description": "Assorted fastener kit #34",
+      "quantity": 5.0,
+      "unit_price": 23.27,
+      "amount": 116.35
+    },
+    {
+      "sku": "NW-035",
+      "description": "Assorted fastener kit #35",
+      "quantity": 5.0,
+      "unit_price": 33.36,
+      "amount": 166.8
+    },
+    {
+      "sku": "NW-036",
+      "description": "Assorted fastener kit #36",
+      "quantity": 20.0,
+      "unit_price": 21.79,
+      "amount": 435.8
+    },
+    {
+      "sku": "NW-037",
+      "description": "Assorted fastener kit #37",
+      "quantity": 5.0,
+      "unit_price": 37.95,
+      "amount": 189.75
+    },
+    {
+      "sku": "NW-038",
+      "description": "Assorted fastener kit #38",
+      "quantity": 5.0,
+      "unit_price": 48.95,
+      "amount": 244.75
+    }
+  ],
+  "subtotal": 12215.05,
+  "tax_amount": 1007.74,
+  "shipping_amount": 0.0,
+  "total": 13222.79,
+  "is_scan": true,
+  "expected_issues": []
+}

@@ -1,0 +1,987 @@
+[
+  {
+    "po_number": "PO-2026-1001",
+    "vendor_id": "V001",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "NW-LUB-5",
+        "description": "Machine lubricant 5L",
+        "quantity": 2.0,
+        "unit_price": 46.9
+      },
+      {
+        "sku": "NW-WS-12",
+        "description": "Flat washer M12 (box of 200)",
+        "quantity": 4.0,
+        "unit_price": 14.2
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1002",
+    "vendor_id": "V002",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "BP-TP-48",
+        "description": "Packing tape 48mm x 100m",
+        "quantity": 40.0,
+        "unit_price": 3.1
+      },
+      {
+        "sku": "BP-BX-1818",
+        "description": "Corrugated box 18x18x18 in",
+        "quantity": 20.0,
+        "unit_price": 1.42
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1003",
+    "vendor_id": "V003",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "CP-PEN-BL",
+        "description": "Ballpoint pens blue (box of 50)",
+        "quantity": 50.0,
+        "unit_price": 11.4
+      },
+      {
+        "sku": "CP-TON-26",
+        "description": "Toner cartridge 26A compatible",
+        "quantity": 2.0,
+        "unit_price": 64.99
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1004",
+    "vendor_id": "V004",
+    "currency": "GBP",
+    "lines": [
+      {
+        "sku": "AF-SS-M8",
+        "description": "Stainless socket screw M8x25 (100)",
+        "quantity": 10.0,
+        "unit_price": 27.4
+      },
+      {
+        "sku": "AF-RIV-48",
+        "description": "Blind rivet 4.8x12 (500)",
+        "quantity": 20.0,
+        "unit_price": 31.2
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1005",
+    "vendor_id": "V005",
+    "currency": "EUR",
+    "lines": [
+      {
+        "sku": "HX-CBL-5M",
+        "description": "Shielded sensor cable 5m",
+        "quantity": 5.0,
+        "unit_price": 12.8
+      },
+      {
+        "sku": "HX-PLC-IO",
+        "description": "PLC I/O expansion module",
+        "quantity": 4.0,
+        "unit_price": 214.0
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1006",
+    "vendor_id": "V006",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "SS-HH-W",
+        "description": "Hard hat, white, ratchet",
+        "quantity": 2.0,
+        "unit_price": 18.9
+      },
+      {
+        "sku": "SS-VEST-L",
+        "description": "Hi-vis vest class 2, L",
+        "quantity": 50.0,
+        "unit_price": 9.8
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1007",
+    "vendor_id": "V008",
+    "currency": "CAD",
+    "lines": [
+      {
+        "sku": "LL-EXIT",
+        "description": "LED exit sign with battery",
+        "quantity": 24.0,
+        "unit_price": 41.75
+      },
+      {
+        "sku": "LL-TUBE-4",
+        "description": "LED tube 4ft 18W (pack of 10)",
+        "quantity": 50.0,
+        "unit_price": 58.5
+      },
+      {
+        "sku": "LL-HB-150",
+        "description": "LED high bay 150W 5000K",
+        "quantity": 24.0,
+        "unit_price": 129.0
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1008",
+    "vendor_id": "V009",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "GT-BIT-SET",
+        "description": "Drill bit set, cobalt, 29 pc",
+        "quantity": 6.0,
+        "unit_price": 62.3
+      },
+      {
+        "sku": "GT-WR-SET",
+        "description": "Combination wrench set SAE/metric",
+        "quantity": 4.0,
+        "unit_price": 88.4
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1009",
+    "vendor_id": "V010",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "MC-DEG-5",
+        "description": "Industrial degreaser 5gal",
+        "quantity": 50.0,
+        "unit_price": 96.5
+      },
+      {
+        "sku": "MC-ABS-25",
+        "description": "Absorbent granules 25lb",
+        "quantity": 4.0,
+        "unit_price": 19.8
+      },
+      {
+        "sku": "MC-IPA-20",
+        "description": "Isopropyl alcohol 99%, 20L",
+        "quantity": 4.0,
+        "unit_price": 74.0
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1010",
+    "vendor_id": "V001",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "NW-WS-12",
+        "description": "Flat washer M12 (box of 200)",
+        "quantity": 2.0,
+        "unit_price": 14.2
+      },
+      {
+        "sku": "NW-GL-L",
+        "description": "Nitrile work gloves, size L (pair)",
+        "quantity": 4.0,
+        "unit_price": 2.15
+      },
+      {
+        "sku": "NW-LUB-5",
+        "description": "Machine lubricant 5L",
+        "quantity": 40.0,
+        "unit_price": 46.9
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1011",
+    "vendor_id": "V002",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "BP-STR-12",
+        "description": "Stretch film 18in x 1500ft",
+        "quantity": 4.0,
+        "unit_price": 21.6
+      },
+      {
+        "sku": "BP-PAL-WD",
+        "description": "Wood pallet 48x40, heat treated",
+        "quantity": 4.0,
+        "unit_price": 14.75
+      },
+      {
+        "sku": "BP-TP-48",
+        "description": "Packing tape 48mm x 100m",
+        "quantity": 10.0,
+        "unit_price": 3.1
+      },
+      {
+        "sku": "BP-BX-1818",
+        "description": "Corrugated box 18x18x18 in",
+        "quantity": 24.0,
+        "unit_price": 1.42
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1012",
+    "vendor_id": "V005",
+    "currency": "EUR",
+    "lines": [
+      {
+        "sku": "HX-CBL-5M",
+        "description": "Shielded sensor cable 5m",
+        "quantity": 20.0,
+        "unit_price": 12.8
+      },
+      {
+        "sku": "HX-PLC-IO",
+        "description": "PLC I/O expansion module",
+        "quantity": 12.0,
+        "unit_price": 214.0
+      },
+      {
+        "sku": "HX-REL-4",
+        "description": "Relay module 4-channel",
+        "quantity": 2.0,
+        "unit_price": 23.5
+      },
+      {
+        "sku": "HX-PSU-24",
+        "description": "Power supply 24V 10A DIN rail",
+        "quantity": 24.0,
+        "unit_price": 89.0
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1013",
+    "vendor_id": "V007",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "OL-FTL",
+        "description": "Full truckload Memphis to Portland",
+        "quantity": 1,
+        "unit_price": 3150.0
+      },
+      {
+        "sku": "OL-FSC",
+        "description": "Fuel surcharge",
+        "quantity": 1,
+        "unit_price": 212.4
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1014",
+    "vendor_id": "V009",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "GT-TAPE-25",
+        "description": "Tape measure 25ft",
+        "quantity": 10.0,
+        "unit_price": 12.95
+      },
+      {
+        "sku": "GT-DRL-20",
+        "description": "Cordless drill 20V kit",
+        "quantity": 5.0,
+        "unit_price": 149.0
+      },
+      {
+        "sku": "GT-WR-SET",
+        "description": "Combination wrench set SAE/metric",
+        "quantity": 6.0,
+        "unit_price": 88.4
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1015",
+    "vendor_id": "V001",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "NW-GL-L",
+        "description": "Nitrile work gloves, size L (pair)",
+        "quantity": 5.0,
+        "unit_price": 2.15
+      },
+      {
+        "sku": "NW-LUB-5",
+        "description": "Machine lubricant 5L",
+        "quantity": 24.0,
+        "unit_price": 46.9
+      },
+      {
+        "sku": "NW-HB-12",
+        "description": "Hex bolt M12 x 60, zinc (box of 100)",
+        "quantity": 20.0,
+        "unit_price": 38.5
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1016",
+    "vendor_id": "V006",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "SS-VEST-L",
+        "description": "Hi-vis vest class 2, L",
+        "quantity": 40.0,
+        "unit_price": 9.8
+      },
+      {
+        "sku": "SS-HH-W",
+        "description": "Hard hat, white, ratchet",
+        "quantity": 10.0,
+        "unit_price": 18.9
+      },
+      {
+        "sku": "SS-GG-CL",
+        "description": "Safety goggles, anti-fog",
+        "quantity": 20.0,
+        "unit_price": 6.45
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1017",
+    "vendor_id": "V003",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "CP-FLD-100",
+        "description": "Manila folders (box of 100)",
+        "quantity": 4.0,
+        "unit_price": 18.25
+      },
+      {
+        "sku": "CP-PAP-A4",
+        "description": "Copy paper letter, 10 reams",
+        "quantity": 5.0,
+        "unit_price": 52.0
+      },
+      {
+        "sku": "CP-TON-26",
+        "description": "Toner cartridge 26A compatible",
+        "quantity": 5.0,
+        "unit_price": 64.99
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1018",
+    "vendor_id": "V001",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "NW-001",
+        "description": "Assorted fastener kit #1",
+        "quantity": 20.0,
+        "unit_price": 35.28
+      },
+      {
+        "sku": "NW-002",
+        "description": "Assorted fastener kit #2",
+        "quantity": 5.0,
+        "unit_price": 42.36
+      },
+      {
+        "sku": "NW-003",
+        "description": "Assorted fastener kit #3",
+        "quantity": 20.0,
+        "unit_price": 57.16
+      },
+      {
+        "sku": "NW-004",
+        "description": "Assorted fastener kit #4",
+        "quantity": 20.0,
+        "unit_price": 41.54
+      },
+      {
+        "sku": "NW-005",
+        "description": "Assorted fastener kit #5",
+        "quantity": 5.0,
+        "unit_price": 29.03
+      },
+      {
+        "sku": "NW-006",
+        "description": "Assorted fastener kit #6",
+        "quantity": 20.0,
+        "unit_price": 48.48
+      },
+      {
+        "sku": "NW-007",
+        "description": "Assorted fastener kit #7",
+        "quantity": 10.0,
+        "unit_price": 25.69
+      },
+      {
+        "sku": "NW-008",
+        "description": "Assorted fastener kit #8",
+        "quantity": 10.0,
+        "unit_price": 8.9
+      },
+      {
+        "sku": "NW-009",
+        "description": "Assorted fastener kit #9",
+        "quantity": 20.0,
+        "unit_price": 25.83
+      },
+      {
+        "sku": "NW-010",
+        "description": "Assorted fastener kit #10",
+        "quantity": 5.0,
+        "unit_price": 6.84
+      },
+      {
+        "sku": "NW-011",
+        "description": "Assorted fastener kit #11",
+        "quantity": 5.0,
+        "unit_price": 28.12
+      },
+      {
+        "sku": "NW-012",
+        "description": "Assorted fastener kit #12",
+        "quantity": 5.0,
+        "unit_price": 22.38
+      },
+      {
+        "sku": "NW-013",
+        "description": "Assorted fastener kit #13",
+        "quantity": 5.0,
+        "unit_price": 8.84
+      },
+      {
+        "sku": "NW-014",
+        "description": "Assorted fastener kit #14",
+        "quantity": 20.0,
+        "unit_price": 11.62
+      },
+      {
+        "sku": "NW-015",
+        "description": "Assorted fastener kit #15",
+        "quantity": 5.0,
+        "unit_price": 57.09
+      },
+      {
+        "sku": "NW-016",
+        "description": "Assorted fastener kit #16",
+        "quantity": 20.0,
+        "unit_price": 4.45
+      },
+      {
+        "sku": "NW-017",
+        "description": "Assorted fastener kit #17",
+        "quantity": 5.0,
+        "unit_price": 38.0
+      },
+      {
+        "sku": "NW-018",
+        "description": "Assorted fastener kit #18",
+        "quantity": 5.0,
+        "unit_price": 39.16
+      },
+      {
+        "sku": "NW-019",
+        "description": "Assorted fastener kit #19",
+        "quantity": 10.0,
+        "unit_price": 37.33
+      },
+      {
+        "sku": "NW-020",
+        "description": "Assorted fastener kit #20",
+        "quantity": 10.0,
+        "unit_price": 10.0
+      },
+      {
+        "sku": "NW-021",
+        "description": "Assorted fastener kit #21",
+        "quantity": 10.0,
+        "unit_price": 59.61
+      },
+      {
+        "sku": "NW-022",
+        "description": "Assorted fastener kit #22",
+        "quantity": 10.0,
+        "unit_price": 30.38
+      },
+      {
+        "sku": "NW-023",
+        "description": "Assorted fastener kit #23",
+        "quantity": 10.0,
+        "unit_price": 7.9
+      },
+      {
+        "sku": "NW-024",
+        "description": "Assorted fastener kit #24",
+        "quantity": 5.0,
+        "unit_price": 45.73
+      },
+      {
+        "sku": "NW-025",
+        "description": "Assorted fastener kit #25",
+        "quantity": 20.0,
+        "unit_price": 18.09
+      },
+      {
+        "sku": "NW-026",
+        "description": "Assorted fastener kit #26",
+        "quantity": 20.0,
+        "unit_price": 12.2
+      },
+      {
+        "sku": "NW-027",
+        "description": "Assorted fastener kit #27",
+        "quantity": 5.0,
+        "unit_price": 14.7
+      },
+      {
+        "sku": "NW-028",
+        "description": "Assorted fastener kit #28",
+        "quantity": 20.0,
+        "unit_price": 23.62
+      },
+      {
+        "sku": "NW-029",
+        "description": "Assorted fastener kit #29",
+        "quantity": 20.0,
+        "unit_price": 33.96
+      },
+      {
+        "sku": "NW-030",
+        "description": "Assorted fastener kit #30",
+        "quantity": 5.0,
+        "unit_price": 46.21
+      },
+      {
+        "sku": "NW-031",
+        "description": "Assorted fastener kit #31",
+        "quantity": 10.0,
+        "unit_price": 58.77
+      },
+      {
+        "sku": "NW-032",
+        "description": "Assorted fastener kit #32",
+        "quantity": 5.0,
+        "unit_price": 42.68
+      },
+      {
+        "sku": "NW-033",
+        "description": "Assorted fastener kit #33",
+        "quantity": 10.0,
+        "unit_price": 32.55
+      },
+      {
+        "sku": "NW-034",
+        "description": "Assorted fastener kit #34",
+        "quantity": 5.0,
+        "unit_price": 23.27
+      },
+      {
+        "sku": "NW-035",
+        "description": "Assorted fastener kit #35",
+        "quantity": 5.0,
+        "unit_price": 33.36
+      },
+      {
+        "sku": "NW-036",
+        "description": "Assorted fastener kit #36",
+        "quantity": 20.0,
+        "unit_price": 21.79
+      },
+      {
+        "sku": "NW-037",
+        "description": "Assorted fastener kit #37",
+        "quantity": 5.0,
+        "unit_price": 37.95
+      },
+      {
+        "sku": "NW-038",
+        "description": "Assorted fastener kit #38",
+        "quantity": 5.0,
+        "unit_price": 48.95
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1019",
+    "vendor_id": "V002",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "BP-TP-48",
+        "description": "Packing tape 48mm x 100m",
+        "quantity": 40.0,
+        "unit_price": 3.1
+      },
+      {
+        "sku": "BP-BX-1818",
+        "description": "Corrugated box 18x18x18 in",
+        "quantity": 24.0,
+        "unit_price": 1.42
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1020",
+    "vendor_id": "V001",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "NW-LUB-5",
+        "description": "Machine lubricant 5L",
+        "quantity": 2.0,
+        "unit_price": 46.9
+      },
+      {
+        "sku": "NW-WS-12",
+        "description": "Flat washer M12 (box of 200)",
+        "quantity": 4.0,
+        "unit_price": 14.2
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1021",
+    "vendor_id": "V004",
+    "currency": "GBP",
+    "lines": [
+      {
+        "sku": "AF-SS-M8",
+        "description": "Stainless socket screw M8x25 (100)",
+        "quantity": 10.0,
+        "unit_price": 27.4
+      },
+      {
+        "sku": "AF-RIV-48",
+        "description": "Blind rivet 4.8x12 (500)",
+        "quantity": 20.0,
+        "unit_price": 31.2
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1022",
+    "vendor_id": "V005",
+    "currency": "EUR",
+    "lines": [
+      {
+        "sku": "HX-CBL-5M",
+        "description": "Shielded sensor cable 5m",
+        "quantity": 5.0,
+        "unit_price": 12.8
+      },
+      {
+        "sku": "HX-PLC-IO",
+        "description": "PLC I/O expansion module",
+        "quantity": 4.0,
+        "unit_price": 214.0
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1023",
+    "vendor_id": "V001",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "NW-GL-L",
+        "description": "Nitrile work gloves, size L (pair)",
+        "quantity": 5.0,
+        "unit_price": 2.15
+      },
+      {
+        "sku": "NW-LUB-5",
+        "description": "Machine lubricant 5L",
+        "quantity": 24.0,
+        "unit_price": 46.9
+      },
+      {
+        "sku": "NW-HB-12",
+        "description": "Hex bolt M12 x 60, zinc (box of 100)",
+        "quantity": 20.0,
+        "unit_price": 38.5
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1024",
+    "vendor_id": "V001",
+    "currency": "USD",
+    "lines": [
+      {
+        "sku": "NW-001",
+        "description": "Assorted fastener kit #1",
+        "quantity": 20.0,
+        "unit_price": 35.28
+      },
+      {
+        "sku": "NW-002",
+        "description": "Assorted fastener kit #2",
+        "quantity": 5.0,
+        "unit_price": 42.36
+      },
+      {
+        "sku": "NW-003",
+        "description": "Assorted fastener kit #3",
+        "quantity": 20.0,
+        "unit_price": 57.16
+      },
+      {
+        "sku": "NW-004",
+        "description": "Assorted fastener kit #4",
+        "quantity": 20.0,
+        "unit_price": 41.54
+      },
+      {
+        "sku": "NW-005",
+        "description": "Assorted fastener kit #5",
+        "quantity": 5.0,
+        "unit_price": 29.03
+      },
+      {
+        "sku": "NW-006",
+        "description": "Assorted fastener kit #6",
+        "quantity": 20.0,
+        "unit_price": 48.48
+      },
+      {
+        "sku": "NW-007",
+        "description": "Assorted fastener kit #7",
+        "quantity": 10.0,
+        "unit_price": 25.69
+      },
+      {
+        "sku": "NW-008",
+        "description": "Assorted fastener kit #8",
+        "quantity": 10.0,
+        "unit_price": 8.9
+      },
+      {
+        "sku": "NW-009",
+        "description": "Assorted fastener kit #9",
+        "quantity": 20.0,
+        "unit_price": 25.83
+      },
+      {
+        "sku": "NW-010",
+        "description": "Assorted fastener kit #10",
+        "quantity": 5.0,
+        "unit_price": 6.84
+      },
+      {
+        "sku": "NW-011",
+        "description": "Assorted fastener kit #11",
+        "quantity": 5.0,
+        "unit_price": 28.12
+      },
+      {
+        "sku": "NW-012",
+        "description": "Assorted fastener kit #12",
+        "quantity": 5.0,
+        "unit_price": 22.38
+      },
+      {
+        "sku": "NW-013",
+        "description": "Assorted fastener kit #13",
+        "quantity": 5.0,
+        "unit_price": 8.84
+      },
+      {
+        "sku": "NW-014",
+        "description": "Assorted fastener kit #14",
+        "quantity": 20.0,
+        "unit_price": 11.62
+      },
+      {
+        "sku": "NW-015",
+        "description": "Assorted fastener kit #15",
+        "quantity": 5.0,
+        "unit_price": 57.09
+      },
+      {
+        "sku": "NW-016",
+        "description": "Assorted fastener kit #16",
+        "quantity": 20.0,
+        "unit_price": 4.45
+      },
+      {
+        "sku": "NW-017",
+        "description": "Assorted fastener kit #17",
+        "quantity": 5.0,
+        "unit_price": 38.0
+      },
+      {
+        "sku": "NW-018",
+        "description": "Assorted fastener kit #18",
+        "quantity": 5.0,
+        "unit_price": 39.16
+      },
+      {
+        "sku": "NW-019",
+        "description": "Assorted fastener kit #19",
+        "quantity": 10.0,
+        "unit_price": 37.33
+      },
+      {
+        "sku": "NW-020",
+        "description": "Assorted fastener kit #20",
+        "quantity": 10.0,
+        "unit_price": 10.0
+      },
+      {
+        "sku": "NW-021",
+        "description": "Assorted fastener kit #21",
+        "quantity": 10.0,
+        "unit_price": 59.61
+      },
+      {
+        "sku": "NW-022",
+        "description": "Assorted fastener kit #22",
+        "quantity": 10.0,
+        "unit_price": 30.38
+      },
+      {
+        "sku": "NW-023",
+        "description": "Assorted fastener kit #23",
+        "quantity": 10.0,
+        "unit_price": 7.9
+      },
+      {
+        "sku": "NW-024",
+        "description": "Assorted fastener kit #24",
+        "quantity": 5.0,
+        "unit_price": 45.73
+      },
+      {
+        "sku": "NW-025",
+        "description": "Assorted fastener kit #25",
+        "quantity": 20.0,
+        "unit_price": 18.09
+      },
+      {
+        "sku": "NW-026",
+        "description": "Assorted fastener kit #26",
+        "quantity": 20.0,
+        "unit_price": 12.2
+      },
+      {
+        "sku": "NW-027",
+        "description": "Assorted fastener kit #27",
+        "quantity": 5.0,
+        "unit_price": 14.7
+      },
+      {
+        "sku": "NW-028",
+        "description": "Assorted fastener kit #28",
+        "quantity": 20.0,
+        "unit_price": 23.62
+      },
+      {
+        "sku": "NW-029",
+        "description": "Assorted fastener kit #29",
+        "quantity": 20.0,
+        "unit_price": 33.96
+      },
+      {
+        "sku": "NW-030",
+        "description": "Assorted fastener kit #30",
+        "quantity": 5.0,
+        "unit_price": 46.21
+      },
+      {
+        "sku": "NW-031",
+        "description": "Assorted fastener kit #31",
+        "quantity": 10.0,
+        "unit_price": 58.77
+      },
+      {
+        "sku": "NW-032",
+        "description": "Assorted fastener kit #32",
+        "quantity": 5.0,
+        "unit_price": 42.68
+      },
+      {
+        "sku": "NW-033",
+        "description": "Assorted fastener kit #33",
+        "quantity": 10.0,
+        "unit_price": 32.55
+      },
+      {
+        "sku": "NW-034",
+        "description": "Assorted fastener kit #34",
+        "quantity": 5.0,
+        "unit_price": 23.27
+      },
+      {
+        "sku": "NW-035",
+        "description": "Assorted fastener kit #35",
+        "quantity": 5.0,
+        "unit_price": 33.36
+      },
+      {
+        "sku": "NW-036",
+        "description": "Assorted fastener kit #36",
+        "quantity": 20.0,
+        "unit_price": 21.79
+      },
+      {
+        "sku": "NW-037",
+        "description": "Assorted fastener kit #37",
+        "quantity": 5.0,
+        "unit_price": 37.95
+      },
+      {
+        "sku": "NW-038",
+        "description": "Assorted fastener kit #38",
+        "quantity": 5.0,
+        "unit_price": 48.95
+      }
+    ]
+  },
+  {
+    "po_number": "PO-2026-1025",
+    "vendor_id": "V005",
+    "currency": "EUR",
+    "lines": [
+      {
+        "sku": "HX-REL-4",
+        "description": "Relay module 4-channel",
+        "quantity": 24.0,
+        "unit_price": 23.5
+      },
+      {
+        "sku": "HX-CBL-5M",
+        "description": "Shielded sensor cable 5m",
+        "quantity": 12.0,
+        "unit_price": 12.8
+      },
+      {
+        "sku": "HX-PLC-IO",
+        "description": "PLC I/O expansion module",
+        "quantity": 12.0,
+        "unit_price": 214.0
+      }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "document_type": "invoice",
+  "vendor_name": "Cedar & Pine Office Goods",
+  "vendor_tax_id": "US-26-5510938",
+  "invoice_number": "INV-4457",
+  "invoice_date": "2026-10-14",
+  "due_date": "2026-11-13",
+  "po_number": "PO-2026-1017",
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "CP-FLD-100",
+      "description": "Manila folders (box of 100)",
+      "quantity": 4.0,
+      "unit_price": 18.25,
+      "amount": 73.0
+    },
+    {
+      "sku": "CP-PAP-A4",
+      "description": "Copy paper letter, 10 reams",
+      "quantity": 5.0,
+      "unit_price": 52.0,
+      "amount": 260.0
+    },
+    {
+      "sku": "CP-TON-26",
+      "description": "Toner cartridge 26A compatible",
+      "quantity": 5.0,
+      "unit_price": 64.99,
+      "amount": 324.95
+    }
+  ],
+  "subtotal": 657.95,
+  "tax_amount": 39.48,
+  "total": 797.43,
+  "shipping_amount": null,
+  "uncertain_fields": [],
+  "notes": null
+}

@@ -1,0 +1,40 @@
+{
+  "file": "09_V010_INV-4208.pdf",
+  "document_type": "invoice",
+  "vendor_name": "Maple Chemical Corp",
+  "vendor_tax_id": "US-72-1184930",
+  "invoice_number": "INV-4208",
+  "invoice_date": "2026-10-25",
+  "due_date": "2026-11-24",
+  "po_number": "PO-2026-1009",
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "MC-DEG-5",
+      "description": "Industrial degreaser 5gal",
+      "quantity": 50.0,
+      "unit_price": 96.5,
+      "amount": 4825.0
+    },
+    {
+      "sku": "MC-ABS-25",
+      "description": "Absorbent granules 25lb",
+      "quantity": 4.0,
+      "unit_price": 19.8,
+      "amount": 79.2
+    },
+    {
+      "sku": "MC-IPA-20",
+      "description": "Isopropyl alcohol 99%, 20L",
+      "quantity": 4.0,
+      "unit_price": 74.0,
+      "amount": 296.0
+    }
+  ],
+  "subtotal": 5200.2,
+  "tax_amount": 344.51,
+  "shipping_amount": 48.5,
+  "total": 5593.21,
+  "is_scan": false,
+  "expected_issues": []
+}

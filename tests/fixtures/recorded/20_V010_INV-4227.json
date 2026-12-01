@@ -1,0 +1,32 @@
+{
+  "document_type": "invoice",
+  "vendor_name": "Maple Chemical Corp",
+  "vendor_tax_id": "US-72-1184930",
+  "invoice_number": "INV-4227",
+  "invoice_date": "2026-10-18",
+  "due_date": "2026-11-17",
+  "po_number": null,
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "MC-IPA-20",
+      "description": "Isopropyl alcohol 99%, 20L",
+      "quantity": 50.0,
+      "unit_price": 74.0,
+      "amount": 3700.0
+    },
+    {
+      "sku": "MC-DEG-5",
+      "description": "Industrial degreaser 5gal",
+      "quantity": 5.0,
+      "unit_price": 96.5,
+      "amount": 482.5
+    }
+  ],
+  "subtotal": 4182.5,
+  "tax_amount": 277.09,
+  "total": 4459.59,
+  "shipping_amount": null,
+  "uncertain_fields": [],
+  "notes": null
+}

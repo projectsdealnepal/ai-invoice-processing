@@ -1,0 +1,33 @@
+{
+  "file": "02_V002_INV-2474.pdf",
+  "document_type": "invoice",
+  "vendor_name": "Bluepeak Packaging Co.",
+  "vendor_tax_id": "US-83-2209471",
+  "invoice_number": "INV-2474",
+  "invoice_date": "2026-10-04",
+  "due_date": "2026-11-03",
+  "po_number": "PO-2026-1002",
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "BP-TP-48",
+      "description": "Packing tape 48mm x 100m",
+      "quantity": 40.0,
+      "unit_price": 3.1,
+      "amount": 124.0
+    },
+    {
+      "sku": "BP-BX-1818",
+      "description": "Corrugated box 18x18x18 in",
+      "quantity": 20.0,
+      "unit_price": 1.42,
+      "amount": 28.4
+    }
+  ],
+  "subtotal": 152.4,
+  "tax_amount": 8.76,
+  "shipping_amount": 0,
+  "total": 161.16,
+  "is_scan": false,
+  "expected_issues": []
+}

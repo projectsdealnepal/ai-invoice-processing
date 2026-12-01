@@ -1,0 +1,33 @@
+{
+  "file": "13_V007_INV-7937.pdf",
+  "document_type": "invoice",
+  "vendor_name": "Orbit Logistics LLC",
+  "vendor_tax_id": "US-55-7781203",
+  "invoice_number": "INV-7937",
+  "invoice_date": "2026-10-07",
+  "due_date": "2026-11-06",
+  "po_number": "PO-2026-1013",
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "OL-FTL",
+      "description": "Full truckload Memphis to Portland",
+      "quantity": 1,
+      "unit_price": 3150.0,
+      "amount": 3150.0
+    },
+    {
+      "sku": "OL-FSC",
+      "description": "Fuel surcharge",
+      "quantity": 1,
+      "unit_price": 212.4,
+      "amount": 212.4
+    }
+  ],
+  "subtotal": 3362.4,
+  "tax_amount": 0.0,
+  "shipping_amount": 0.0,
+  "total": 3362.4,
+  "is_scan": false,
+  "expected_issues": []
+}

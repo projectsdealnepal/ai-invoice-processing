@@ -1,0 +1,28 @@
+{
+  "file": "22_V005_CN-1660.pdf",
+  "document_type": "credit_note",
+  "vendor_name": "Helix Electronics GmbH",
+  "vendor_tax_id": "DE 318 274 991",
+  "invoice_number": "CN-1660",
+  "invoice_date": "2026-10-21",
+  "due_date": null,
+  "po_number": "PO-2026-1005",
+  "currency": "EUR",
+  "line_items": [
+    {
+      "sku": "HX-CBL-5M",
+      "description": "Return: Shielded sensor cable 5m",
+      "quantity": -2,
+      "unit_price": 12.8,
+      "amount": -25.6
+    }
+  ],
+  "subtotal": -25.6,
+  "tax_amount": -4.86,
+  "shipping_amount": 0.0,
+  "total": -30.46,
+  "is_scan": false,
+  "expected_issues": [
+    "credit_note"
+  ]
+}

@@ -1,0 +1,11 @@
+vendor_id,name,aliases,country,currency,tax_id,qbo_vendor_ref
+V001,Northwind Industrial Supply,Northwind Industrial|Northwind Supply,US,USD,US-47-1938274,
+V002,Bluepeak Packaging Co.,Bluepeak Packaging|BluePeak Pkg,US,USD,US-83-2209471,
+V003,Cedar & Pine Office Goods,Cedar and Pine Office Goods|Cedar & Pine,US,USD,US-26-5510938,
+V004,Atlas Fasteners Ltd,Atlas Fasteners Limited,GB,GBP,GB 284 1937 22,
+V005,Helix Electronics GmbH,Helix Electronics,DE,EUR,DE 318 274 991,
+V006,Summit Safety Gear,Summit Safety|Summit Safety Gear Inc.,US,USD,US-91-4402816,
+V007,Orbit Logistics LLC,Orbit Logistics,US,USD,US-55-7781203,
+V008,Lumen Lighting Inc,Lumen Lighting,CA,CAD,CA 81927 3341 RT0001,
+V009,Granite Tools & Hardware,Granite Tools and Hardware|Granite Tools,US,USD,US-38-6620915,
+V010,Maple Chemical Corp,Maple Chemical Corporation|Maple Chemical,US,USD,US-72-1184930,

@@ -1,0 +1,39 @@
+{
+  "document_type": "invoice",
+  "vendor_name": "Summit Safety Gear",
+  "vendor_tax_id": "US-91-4402816",
+  "invoice_number": "INV-1852",
+  "invoice_date": "2026-10-13",
+  "due_date": "2026-11-12",
+  "po_number": "PO-2026-1016",
+  "currency": "USD",
+  "line_items": [
+    {
+      "sku": "SS-VEST-L",
+      "description": "Hi-vis vest class 2, L",
+      "quantity": 40.0,
+      "unit_price": 9.8,
+      "amount": 392.0
+    },
+    {
+      "sku": "SS-HH-W",
+      "description": "Hard hat, white, ratchet",
+      "quantity": 10.0,
+      "unit_price": 21.17,
+      "amount": 211.7
+    },
+    {
+      "sku": "SS-GG-CL",
+      "description": "Safety goggles, anti-fog",
+      "quantity": 20.0,
+      "unit_price": 6.45,
+      "amount": 129.0
+    }
+  ],
+  "subtotal": 732.7,
+  "tax_amount": 0.0,
+  "total": 732.7,
+  "shipping_amount": null,
+  "uncertain_fields": [],
+  "notes": null
+}

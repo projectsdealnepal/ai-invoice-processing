@@ -1,0 +1,32 @@
+{
+  "document_type": "invoice",
+  "vendor_name": "Lumen Lighting Inc",
+  "vendor_tax_id": "CA 81927 3341 RT0001",
+  "invoice_number": "INV-5648",
+  "invoice_date": "2026-10-19",
+  "due_date": "2026-11-18",
+  "po_number": "PO-2026-1002",
+  "currency": "CAD",
+  "line_items": [
+    {
+      "sku": "LL-TUBE-4",
+      "description": "LED tube 4ft 18W (pack of 10)",
+      "quantity": 5.0,
+      "unit_price": 58.5,
+      "amount": 292.5
+    },
+    {
+      "sku": "LL-HB-150",
+      "description": "LED high bay 150W 5000K",
+      "quantity": 20.0,
+      "unit_price": 129.0,
+      "amount": 2580.0
+    }
+  ],
+  "subtotal": 2872.5,
+  "tax_amount": 143.62,
+  "total": 3016.12,
+  "shipping_amount": null,
+  "uncertain_fields": [],
+  "notes": null
+}

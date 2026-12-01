@@ -1,0 +1,39 @@
+{
+  "document_type": "invoice",
+  "vendor_name": "Lumen Lighting Inc",
+  "vendor_tax_id": "CA 81927 3341 RT0001",
+  "invoice_number": "INV-5611",
+  "invoice_date": "2026-10-19",
+  "due_date": "2026-11-18",
+  "po_number": "PO-2026-1007",
+  "currency": "CAD",
+  "line_items": [
+    {
+      "sku": "LL-EXIT",
+      "description": "LED exit sign with battery",
+      "quantity": 24.0,
+      "unit_price": 41.75,
+      "amount": 1002.0
+    },
+    {
+      "sku": "LL-TUBE-4",
+      "description": "LED tube 4ft 18W (pack of 10)",
+      "quantity": 50.0,
+      "unit_price": 58.5,
+      "amount": 2925.0
+    },
+    {
+      "sku": "LL-HB-150",
+      "description": "LED high bay 150W 5000K",
+      "quantity": 24.0,
+      "unit_price": 129.0,
+      "amount": 3096.0
+    }
+  ],
+  "subtotal": 7023.0,
+  "tax_amount": 351.15,
+  "total": 7399.15,
+  "shipping_amount": 25.0,
+  "uncertain_fields": [],
+  "notes": null
+}

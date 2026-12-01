@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoiceflow"
+version = "1.0.0"
+description = "AI invoice processing: read supplier invoices and POs with Claude, check them against vendors and purchase orders, review exceptions, post to QuickBooks."
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Anand Gachhadar" }]
+requires-python = ">=3.11"
+dependencies = [
+  "anthropic>=2.15",
+  "pydantic>=2.7",
+  "requests>=2.31",
+  "pypdfium2>=4.30",
+  "pillow>=10",
+  "streamlit>=1.40",
+  "pandas>=2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "reportlab>=4"]
+
+[project.scripts]
+invoiceflow = "invoiceflow.cli:main"
+
+[tool.setuptools]
+packages = ["invoiceflow"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
