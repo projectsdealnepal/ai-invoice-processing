@@ -103,7 +103,9 @@ st.dataframe(table, hide_index=True, width="stretch", height=min(38 * (len(table
 
 ids = [d["id"] for d in queue]
 default = next((i for i, d in enumerate(queue) if d["status"] == "needs_review"), 0)
-doc_id = st.selectbox("Open document", ids, index=default,
+if st.session_state.get("open_doc") not in ids:
+    st.session_state["open_doc"] = ids[default]
+doc_id = st.selectbox("Open document", ids, key="open_doc",
                       format_func=lambda i: next(f"#{d['id']}  {d['data']['vendor_name']}  {d['data']['invoice_number']}"
                                                  for d in queue if d["id"] == i))
 doc = store.get(doc_id)
